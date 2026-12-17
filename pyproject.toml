@@ -1,0 +1,25 @@
+[project]
+name = "plot-8-fjordar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ebba Ekblom", email = "ebba.ekblom@smhi.se" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "cmocean>=4.0.3",
+    "contextily>=1.7.1",
+    "geopandas>=1.2.1",
+    "gpxpy>=1.6.2",
+    "pandas>=3.1.2",
+    "ruff>=0.17.7",
+    "truststore>=0.10.5",
+]
+
+[project.scripts]
+plot-8-fjordar = "plot_8_fjordar:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
